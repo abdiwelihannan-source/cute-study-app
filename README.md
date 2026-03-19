@@ -1,2 +1,1 @@
-# cute-study-app
-a cute game study app with flashcards and timer
+cute study app. this my first one EVER!!! started march 2026 :)
